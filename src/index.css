@@ -1,0 +1,16 @@
+.active{
+
+    background-color: #ffdd00 !important;
+    border-bottom: 3px solid #ffdd00;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ef0000; 
+  
+  background-image: radial-gradient(circle at top right, #1a1a1a, #0d0d0d);
+  background-attachment: fixed; 
+  color: #ffffff; 
+  min-height: 100vh; 
+}
